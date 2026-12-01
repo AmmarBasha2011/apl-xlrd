@@ -1,0 +1,20 @@
+{
+  "name": "xlrd",
+  "package": "xlrd",
+  "version": "1.0.0",
+  "title": "مكتبة xlrd — قراءة إكسل القديم للغة APL",
+  "description": "قراءة إكسل القديم. كلمات عربية للغة APL تلف حزمة xlrd.",
+  "entry": "xlrd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xlrd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xlrd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xlrd"
+}
